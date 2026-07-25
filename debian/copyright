@@ -1,0 +1,8 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: autoscroll
+Upstream-Contact: Nathan Calow <nathan@npc-it.co.uk>
+Source: https://github.com/NPC-I/autoscroll-linux
+
+Files: *
+Copyright: 2026 Nathan Calow
+License: MIT

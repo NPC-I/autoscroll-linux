@@ -1,0 +1,16 @@
+autoscroll (1-1) unstable; urgency=medium
+
+  * Run as non-root autoscroll user instead of root
+  * udev class-based device matching (ID_INPUT_MOUSE) instead of broad input group
+  * systemd sandboxing: ProtectSystem=strict, PrivateNetwork=true, and more
+  * Fixed trim() leading-whitespace bug
+  * Bounds-checked config parsing (strtol/strtod + range validation)
+  * Replaced strncpy with snprintf for guaranteed null termination
+
+ -- nathan <nathan@npc-it.co.uk>  Fri, 24 Jul 2026 00:00:00 +0000
+
+autoscroll (0.1-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- nathan <nathan@npc-it.co.uk>  Thu, 23 Jul 2026 00:00:00 +0000
